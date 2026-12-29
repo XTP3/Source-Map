@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Map Audit"
+  short_description: "Review project maps and instructions without edits"
+  default_prompt: "Use $source-map-audit to check this project's maps and guidance, and report concrete issues without editing files."

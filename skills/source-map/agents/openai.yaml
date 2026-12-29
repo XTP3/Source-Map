@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Map"
+  short_description: "Find code and maintain project knowledge"
+  default_prompt: "Use $source-map to locate the relevant implementation, follow project rules and update any affected maps."

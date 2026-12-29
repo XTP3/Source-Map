@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Map Create"
+  short_description: "Set up AGENTS.md and build or repair project maps"
+  default_prompt: "Use $source-map-create to initialize or extend the knowledge for this project and verify the resulting routes."

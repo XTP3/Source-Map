@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Map Refactor"
+  short_description: "Reorganize maps while preserving project rules"
+  default_prompt: "Use $source-map-refactor to simplify this project's instructions and indexes, preserve existing rules and check the resulting links."
